@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="cl.duoc.tecnofix.controller.MainController"
+            styleClass="root-pane">
+
+    <top>
+        <VBox spacing="10" styleClass="header-box">
+            <padding><Insets top="16" right="20" bottom="12" left="20"/></padding>
+            <HBox alignment="CENTER_LEFT" spacing="12">
+                <Label text="TecnoFix" styleClass="title-label"/>
+                <Label text="Sistema de Gestión de Órdenes Técnicas" styleClass="subtitle-label"/>
+            </HBox>
+
+            <HBox spacing="12" alignment="CENTER_LEFT">
+                <Label text="Buscar (Código o Cliente):"/>
+                <TextField fx:id="txtBuscar" promptText="Ej: NB-1024, 18456789-2 o Camila..." prefWidth="280"/>
+                <Label text="Tipo:"/>
+                <ComboBox fx:id="cbFiltroTipo" prefWidth="150"/>
+                <Region HBox.hgrow="ALWAYS"/>
+                <Label fx:id="lblResumen" text="Órdenes visibles: 0 | Total: $0" styleClass="badge-resumen"/>
+            </HBox>
+        </VBox>
+    </top>
+
+    <center>
+        <VBox spacing="10">
+            <padding><Insets top="10" right="20" bottom="10" left="20"/></padding>
+            <TableView fx:id="tablaDispositivos" VBox.vgrow="ALWAYS">
+                <columns>
+                    <TableColumn fx:id="colCodigo" text="Código Orden" prefWidth="115"/>
+                    <TableColumn fx:id="colTipo" text="Tipo" prefWidth="110"/>
+                    <TableColumn fx:id="colEquipo" text="Equipo (Marca / Modelo / Año)" prefWidth="230"/>
+                    <TableColumn fx:id="colCliente" text="Cliente (RUT - Nombre)" prefWidth="240"/>
+                    <TableColumn fx:id="colEstado" text="Estado" prefWidth="125"/>
+                    <TableColumn fx:id="colCosto" text="Valor Estimado" prefWidth="120"/>
+                </columns>
+            </TableView>
+        </VBox>
+    </center>
+
+    <bottom>
+        <VBox spacing="8">
+            <padding><Insets top="6" right="20" bottom="16" left="20"/></padding>
+            <HBox spacing="10" alignment="CENTER_LEFT">
+                <Button text="+ Nuevo Dispositivo" onAction="#onNuevo" styleClass="btn-primary"/>
+                <Button text="Editar Seleccionado" onAction="#onEditar" styleClass="btn-secondary"/>
+                <Button text="Avanzar Estado" onAction="#onAvanzarEstado" styleClass="btn-accent"/>
+                <Button text="Ver Resumen" onAction="#onVerDetalle" styleClass="btn-secondary"/>
+                <Region HBox.hgrow="ALWAYS"/>
+                <Button text="Eliminar" onAction="#onEliminar" styleClass="btn-danger"/>
+            </HBox>
+            <Label fx:id="lblMensaje" text="Listo." maxWidth="Infinity" styleClass="status-bar"/>
+        </VBox>
+    </bottom>
+</BorderPane>

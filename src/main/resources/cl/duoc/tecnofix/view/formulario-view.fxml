@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="cl.duoc.tecnofix.controller.FormularioController"
+      spacing="12" prefWidth="520" styleClass="form-pane">
+    <padding><Insets top="18" right="20" bottom="18" left="20"/></padding>
+
+    <Label text="Datos del Cliente (Entidad Relacionada)" styleClass="section-title"/>
+    <HBox spacing="12" alignment="CENTER_LEFT">
+        <ComboBox fx:id="cbClientes" promptText="Seleccionar cliente registrado..." prefWidth="300"/>
+        <CheckBox fx:id="chkClienteNuevo" text="Registrar cliente nuevo"/>
+    </HBox>
+    <GridPane hgap="10" vgap="8">
+        <Label text="RUT:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtRutCliente" promptText="18456789-2" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+        <Label text="Teléfono (9 dígitos):" GridPane.rowIndex="0" GridPane.columnIndex="2"/>
+        <TextField fx:id="txtTelefonoCliente" promptText="987654321" GridPane.rowIndex="0" GridPane.columnIndex="3"/>
+        <Label text="Nombre completo:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtNombreCliente" promptText="Nombre y Apellidos" GridPane.rowIndex="1" GridPane.columnIndex="1" GridPane.columnSpan="3"/>
+    </GridPane>
+
+    <Separator/>
+    <Label text="Datos Generales del Dispositivo" styleClass="section-title"/>
+    <GridPane hgap="10" vgap="8">
+        <Label text="Tipo:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+        <ComboBox fx:id="cbTipo" promptText="Seleccione tipo" prefWidth="150" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+        <Label text="Código Orden:" GridPane.rowIndex="0" GridPane.columnIndex="2"/>
+        <TextField fx:id="txtCodigo" promptText="NB-0000 / SP-0000" GridPane.rowIndex="0" GridPane.columnIndex="3"/>
+
+        <Label text="Marca:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtMarca" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+        <Label text="Modelo:" GridPane.rowIndex="1" GridPane.columnIndex="2"/>
+        <TextField fx:id="txtModelo" GridPane.rowIndex="1" GridPane.columnIndex="3"/>
+
+        <Label text="Año (2010-2026):" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtAnio" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+        <Label text="Estado:" GridPane.rowIndex="2" GridPane.columnIndex="2"/>
+        <ComboBox fx:id="cbEstado" prefWidth="150" GridPane.rowIndex="2" GridPane.columnIndex="3"/>
+    </GridPane>
+
+    <Separator/>
+    <Label text="Atributos Específicos por Tipo" styleClass="section-title"/>
+    <GridPane hgap="10" vgap="8">
+        <Label text="[Notebook] RAM (4-64 GB):" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtRam" prefWidth="100" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+        <Label text="Almacenamiento:" GridPane.rowIndex="0" GridPane.columnIndex="2"/>
+        <ComboBox fx:id="cbAlmacenamientoNb" prefWidth="130" GridPane.rowIndex="0" GridPane.columnIndex="3"/>
+
+        <Label text="[Smartphone] GB (32-1024):" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtAlmacenamientoSp" prefWidth="100" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+        <Label text="Sistema Operativo:" GridPane.rowIndex="1" GridPane.columnIndex="2"/>
+        <ComboBox fx:id="cbSistemaOp" prefWidth="130" GridPane.rowIndex="1" GridPane.columnIndex="3"/>
+    </GridPane>
+
+    <Label fx:id="lblErrorForm" text="" wrapText="true" styleClass="error-text"/>
+
+    <HBox spacing="10" alignment="CENTER_RIGHT">
+        <Button text="Cancelar" onAction="#onCancelar" styleClass="btn-secondary"/>
+        <Button text="Guardar Orden" onAction="#onGuardar" styleClass="btn-primary"/>
+    </HBox>
+</VBox>

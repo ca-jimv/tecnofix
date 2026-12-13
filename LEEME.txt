@@ -1,0 +1,15 @@
+TECNOFIX (VERSION LIVIANA) - EVALUACION FINAL TRANSVERSAL (DSY1102)
+===================================================================
+
+1. BASE DE DATOS MYSQL:
+   - Ejecuta el archivo scripts/tecnofix_mysql.sql en MySQL Workbench o consola.
+   - Verifica las credenciales en cl.duoc.tecnofix.conexion.ConexionBD (por defecto root sin clave en puerto 3306).
+
+2. EJECUCION DEL PROYECTO:
+   - Abre la carpeta TecnoFix_EFT_Liviano en IntelliJ IDEA como proyecto Maven.
+   - Ejecuta la clase cl.duoc.tecnofix.Launcher (o mediante terminal: mvn clean javafx:run).
+
+3. ESTRUCTURA SIMPLIFICADA (100% CUMPLIMIENTO RUBRICA):
+   - Model (7 archivos): Dispositivo (abstracta), Notebook, Smartphone, Cliente, DiagnosticoGenerable, EstadoOrden, ValidacionException.
+   - DAO & Repository (4 archivos): DispositivoDAO (interfaz), MySQLDispositivoDAO (PreparedStatement), PersistenciaException y DispositivoRepository (Regla R2: máx. 3 equipos por cliente).
+   - MVC JavaFX (2 controladores + 2 vistas + 1 CSS): MainController (tabla, búsqueda en tiempo real + filtro por tipo I3, avanzar estado, eliminar) y FormularioController (modal registrar/editar con habilitación dinámica).

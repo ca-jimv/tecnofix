@@ -1,0 +1,112 @@
+.root-pane, .form-pane {
+    -fx-background-color: #f4f7fa;
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+    -fx-font-size: 13px;
+}
+
+.header-box {
+    -fx-background-color: #1e293b;
+}
+
+.title-label {
+    -fx-text-fill: #38bdf8;
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+}
+
+.subtitle-label {
+    -fx-text-fill: #e2e8f0;
+    -fx-font-size: 14px;
+}
+
+.header-box .label {
+    -fx-text-fill: #f1f5f9;
+}
+
+.badge-resumen {
+    -fx-background-color: #0f172a;
+    -fx-text-fill: #38bdf8;
+    -fx-padding: 6 12 6 12;
+    -fx-background-radius: 6;
+    -fx-font-weight: bold;
+}
+
+.section-title {
+    -fx-font-weight: bold;
+    -fx-text-fill: #0f172a;
+    -fx-font-size: 14px;
+}
+
+.table-view {
+    -fx-border-color: #cbd5e1;
+    -fx-border-radius: 4;
+}
+
+.table-view .column-header {
+    -fx-background-color: #e2e8f0;
+    -fx-font-weight: bold;
+}
+
+.btn-primary {
+    -fx-background-color: #0284c7;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-padding: 7 14 7 14;
+    -fx-background-radius: 5;
+    -fx-cursor: hand;
+}
+
+.btn-primary:hover {
+    -fx-background-color: #0369a1;
+}
+
+.btn-accent {
+    -fx-background-color: #0d9488;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-padding: 7 14 7 14;
+    -fx-background-radius: 5;
+    -fx-cursor: hand;
+}
+
+.btn-secondary {
+    -fx-background-color: #cbd5e1;
+    -fx-text-fill: #1e293b;
+    -fx-font-weight: bold;
+    -fx-padding: 7 14 7 14;
+    -fx-background-radius: 5;
+    -fx-cursor: hand;
+}
+
+.btn-danger {
+    -fx-background-color: #dc2626;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-padding: 7 14 7 14;
+    -fx-background-radius: 5;
+    -fx-cursor: hand;
+}
+
+.status-bar {
+    -fx-padding: 8 12 8 12;
+    -fx-background-color: #e2e8f0;
+    -fx-background-radius: 4;
+    -fx-text-fill: #1e293b;
+}
+
+.msg-ok {
+    -fx-background-color: #dcfce7;
+    -fx-text-fill: #166534;
+    -fx-border-color: #86efac;
+}
+
+.msg-error {
+    -fx-background-color: #fee2e2;
+    -fx-text-fill: #991b1b;
+    -fx-border-color: #fca5a5;
+}
+
+.error-text {
+    -fx-text-fill: #dc2626;
+    -fx-font-weight: bold;
+}
